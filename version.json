@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.7.4",
+  "version": "0.8.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip",
-    "bytes": 374539,
-    "sha256": "2d77364d3779a98da8fd82962a86f0e784a1f56907d6ffd47cc974be79a027bc"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip",
+    "bytes": 491320,
+    "sha256": "fc3833a809542d9fc8a34bfddf2dd133338eb8d78540bc2dda06c5407beb84df"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip\n\nLos nombres largos ya no se salen de sus recuadros en la rueda: pasan a dos líneas o se reducen un poco.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip\n\nLong names no longer spill out of their boxes on the wheel: they wrap to two lines or shrink slightly."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip\n\nNovedades:\n- OrbitIt habla 9 idiomas: español e inglés, y en beta portugués (Brasil), francés, alemán, italiano, japonés, coreano y chino. Sigue el idioma de After Effects y se puede elegir en Ajustes. Las traducciones beta son borradores: si ves algo raro, cuéntanoslo desde Sugerencias.\n- Los textos largos usan una versión corta en la rueda cuando no caben.\n- La página Recientes ya sale en tu idioma.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip\n\nWhat's new:\n- OrbitIt speaks 9 languages: Spanish and English, plus Portuguese (Brazil), French, German, Italian, Japanese, Korean and Chinese in beta. It follows After Effects' language and you can pick one in Settings. The beta translations are drafts: if something looks off, tell us through Suggestions.\n- Long labels use a short version on the wheel when they don't fit.\n- The Recent page now shows in your language."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.4"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.8.0"
 }
