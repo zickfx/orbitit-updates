@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip",
-    "bytes": 370148,
-    "sha256": "be252ec5367be8a9501a5217d5062cd3b233ad5841ec734ea57a7d92e680563c"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip",
+    "bytes": 372856,
+    "sha256": "b59b04c1811ad2dea0d34e75f0b76d2959eb9510ee7639e8509cdf32e677c97f"
   },
   "releaseNotes": {
-    "es": "HOTFIX · Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip\nArreglo: enviar una sugerencia ya no se queda en Enviando.",
-    "en": "HOTFIX · Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip\nFix: sending a suggestion no longer gets stuck on Sending."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip\n\nOrbitIt ahora está firmado digitalmente con el certificado de ZickFX, el mismo que EDITKIT. Las próximas actualizaciones también irán firmadas. Para instalarlo con un instalador de ZXP, usa OrbitIt-0.7.3.zxp.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip\n\nOrbitIt is now digitally signed with the ZickFX certificate, the same one as EDITKIT. Future updates will be signed too. To install it with a ZXP installer, use OrbitIt-0.7.3.zxp."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.2"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.3"
 }
