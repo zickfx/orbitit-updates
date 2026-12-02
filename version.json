@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip",
-    "bytes": 372856,
-    "sha256": "b59b04c1811ad2dea0d34e75f0b76d2959eb9510ee7639e8509cdf32e677c97f"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip",
+    "bytes": 374539,
+    "sha256": "2d77364d3779a98da8fd82962a86f0e784a1f56907d6ffd47cc974be79a027bc"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip\n\nOrbitIt ahora está firmado digitalmente con el certificado de ZickFX, el mismo que EDITKIT. Las próximas actualizaciones también irán firmadas. Para instalarlo con un instalador de ZXP, usa OrbitIt-0.7.3.zxp.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.3/OrbitIt-0.7.3.zip\n\nOrbitIt is now digitally signed with the ZickFX certificate, the same one as EDITKIT. Future updates will be signed too. To install it with a ZXP installer, use OrbitIt-0.7.3.zxp."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip\n\nLos nombres largos ya no se salen de sus recuadros en la rueda: pasan a dos líneas o se reducen un poco.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.4/OrbitIt-0.7.4.zip\n\nLong names no longer spill out of their boxes on the wheel: they wrap to two lines or shrink slightly."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.3"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.4"
 }
