@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.1/OrbitIt-0.7.1.zip",
-    "bytes": 369816,
-    "sha256": "e360afe0e9b2418a3b7ce05ffbde96cfae33ab37965726bd6a1b4a9fc1a60c12"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip",
+    "bytes": 370148,
+    "sha256": "be252ec5367be8a9501a5217d5062cd3b233ad5841ec734ea57a7d92e680563c"
   },
   "releaseNotes": {
-    "es": "Prueba del nuevo actualizador: OrbitIt se actualiza sin reiniciar After Effects.",
-    "en": "Test of the new updater: OrbitIt updates without restarting After Effects."
+    "es": "HOTFIX · Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip\nArreglo: enviar una sugerencia ya no se queda en Enviando.",
+    "en": "HOTFIX · Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.7.2/OrbitIt-0.7.2.zip\nFix: sending a suggestion no longer gets stuck on Sending."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.1"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.7.2"
 }
