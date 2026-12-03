@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip",
-    "bytes": 491320,
-    "sha256": "fc3833a809542d9fc8a34bfddf2dd133338eb8d78540bc2dda06c5407beb84df"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip",
+    "bytes": 494369,
+    "sha256": "be9bd03c4f4be569c9f39327fcc51dea7096999c8222c9b2bb82c3d5b7d6b82a"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip\n\nNovedades:\n- OrbitIt habla 9 idiomas: español e inglés, y en beta portugués (Brasil), francés, alemán, italiano, japonés, coreano y chino. Sigue el idioma de After Effects y se puede elegir en Ajustes. Las traducciones beta son borradores: si ves algo raro, cuéntanoslo desde Sugerencias.\n- Los textos largos usan una versión corta en la rueda cuando no caben.\n- La página Recientes ya sale en tu idioma.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.0/OrbitIt-0.8.0.zip\n\nWhat's new:\n- OrbitIt speaks 9 languages: Spanish and English, plus Portuguese (Brazil), French, German, Italian, Japanese, Korean and Chinese in beta. It follows After Effects' language and you can pick one in Settings. The beta translations are drafts: if something looks off, tell us through Suggestions.\n- Long labels use a short version on the wheel when they don't fit.\n- The Recent page now shows in your language."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip\n- Sugerencias: el mínimo de 10 caracteres ya se ve (contador y botón Enviar que explica el motivo); también los máximos del mensaje y del contacto.\n- \"Adjuntar registro reciente\" viene activado y se recuerda si lo desmarcas. Sin datos personales: se quitan usuario, equipo, rutas, correos, URLs y tokens; solo las últimas líneas (máx. 3 KB).",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip\n- Suggestions: the 10-character minimum is now visible (counter, and a Send button that explains why); so are the message and contact maximums.\n- \"Attach recent log\" is on by default and remembered if you untick it. No personal data: user, computer, paths, e-mails, URLs and tokens are removed; only the last lines (3 KB max)."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.8.0"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.8.1"
 }
