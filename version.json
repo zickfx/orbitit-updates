@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip",
-    "bytes": 494369,
-    "sha256": "be9bd03c4f4be569c9f39327fcc51dea7096999c8222c9b2bb82c3d5b7d6b82a"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.9.0/OrbitIt-0.9.0.zip",
+    "bytes": 509633,
+    "sha256": "620659b917f6aec430b56245eb38ce0bee90632e44b80aae70050654821ace97"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip\n- Sugerencias: el mínimo de 10 caracteres ya se ve (contador y botón Enviar que explica el motivo); también los máximos del mensaje y del contacto.\n- \"Adjuntar registro reciente\" viene activado y se recuerda si lo desmarcas. Sin datos personales: se quitan usuario, equipo, rutas, correos, URLs y tokens; solo las últimas líneas (máx. 3 KB).",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.8.1/OrbitIt-0.8.1.zip\n- Suggestions: the 10-character minimum is now visible (counter, and a Send button that explains why); so are the message and contact maximums.\n- \"Attach recent log\" is on by default and remembered if you untick it. No personal data: user, computer, paths, e-mails, URLs and tokens are removed; only the last lines (3 KB max)."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.9.0/OrbitIt-0.9.0.zip\n\nNovedades:\n- Carpeta Alinear: con una capa seleccionada en el visor, abre la rueda y entra en Alinear. Cada dirección alinea a su borde o esquina y el centro centra. Clic mueve la capa, Shift mueve el ancla y Alt hace ambas cosas. Alinea a la comp o a la selección, con margen y Repetir, y funciona con capas emparentadas y con keyframes.\n- Selector de idioma en la cabecera del panel.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.9.0/OrbitIt-0.9.0.zip\n\nWhat's new:\n- Align folder: with a layer selected in the viewer, open the wheel and enter Align. Each direction aligns to its edge or corner, and the centre centers. Click moves the layer, Shift moves the anchor point and Alt does both. Aligns to the comp or to the selection, with a margin and Repeat, and works with parented layers and keyframes.\n- Language picker in the panel header."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.8.1"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.9.0"
 }
