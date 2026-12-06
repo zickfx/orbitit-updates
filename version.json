@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.12.0/OrbitIt-0.12.0.zip",
-    "bytes": 636775,
-    "sha256": "f8aadbb7fb328157484941d82c9fc7dd52e4d51e4cc9e837b59ae98c493f7cb1"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip",
+    "bytes": 666712,
+    "sha256": "c10b2a04c199841f2e3b81fc43d62e476e740638fe72d8ae58aa0f9a2fd8a1fe"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.12.0/OrbitIt-0.12.0.zip\n\nNovedades:\n- Presets: la pestaña muestra todos tus presets, con usar, renombrar, duplicar y eliminar.\n- Bitácora en App: cuántas veces abriste la rueda, lo que ejecutaste y tus búsquedas, y 23 secretos escondidos por descubrir. Se actualiza sola.\n- Secreto dorado: encuentra los otros 23 y lo sabrás.\n- El logo del panel vuelve a estar centrado.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.12.0/OrbitIt-0.12.0.zip\n\nWhat's new:\n- Presets: the tab lists all your presets, with use, rename, duplicate and delete.\n- Logbook in App: how many times you opened the wheel, what you ran and your searches, plus 23 hidden secrets to discover. It updates by itself.\n- Golden secret: find the other 23 and you'll know.\n- The panel logo is centered again."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip\n\nNovedades:\n- Aviso de versión nueva siempre activo: ocupa el panel y aparece una línea discreta bajo la rueda hasta que actualizas.\n- Copias de seguridad automáticas de tu configuración (las 5 últimas), con restaurar en Presets. Si la configuración se daña, se recupera sola.\n- Arreglos rápidos: los errores de esta versión se pueden corregir sin que tengas que actualizar.\n- Informes de error automáticos (solo si das permiso) para arreglar fallos antes.\n- Canal beta opcional en App › Actualizaciones.\n- Botón de donación con corazón. OrbitIt siempre será gratis.\n- Instala EDITKIT desde OrbitIt con un clic; sus acciones aparecen en tus ruedas.\n- Los presets exportados guardan su versión.\n- Nuevos usuarios: abrir carpetas al pasar el cursor y favoritos de inicio (Sólido, Capa de ajuste y Null).",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip\n\nWhat's new:\n- Always-on new version notice: it covers the panel and shows a subtle line under the wheel until you update.\n- Automatic backups of your settings (last 5), with restore in Presets. A damaged config recovers by itself.\n- Quick fixes: bugs in this version can be fixed without you having to update.\n- Automatic error reports (only with your permission) to fix bugs sooner.\n- Optional beta channel in App › Updates.\n- Donate button with a heart. OrbitIt will always be free.\n- Install EDITKIT from OrbitIt in one click; its actions appear in your wheels.\n- Exported presets keep their version.\n- New users: folders open on hover and starter favorites (Solid, Adjustment Layer and Null)."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.12.0"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.13.0"
 }
