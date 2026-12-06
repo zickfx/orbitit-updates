@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.10.1/OrbitIt-0.10.1.zip",
-    "bytes": 566841,
-    "sha256": "f8c11866f2d78c84bf05ffbf784b869bb62b4ffdd7b4ea4f48a0c721d273c3d4"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.11.0/OrbitIt-0.11.0.zip",
+    "bytes": 608664,
+    "sha256": "75508272f2ffb0903cecdd0fdab9352fdf9a7691a50982caa730e0eafa4cb2ea"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.10.1/OrbitIt-0.10.1.zip\n\nNovedades:\n- EffectCraft (BETA): nuevo panel \"OrbitIt BETA\" dentro de EffectCraft (Ventana): muestra si OrbitIt está conectado, activa o desactiva la rueda y recarga los menús.\n- EffectCraft no puede abrir programas por sí mismo: si al abrirlo OrbitIt no está abierto, ahora te avisa y te dice cómo abrirlo.\n- OrbitIt aparece en el menú Inicio (se encuentra con la búsqueda de Windows) y deja un acceso directo en el escritorio una vez.\n- Al salir de OrbitIt desde la bandeja te avisa de que EffectCraft no podrá volver a abrirlo.\n- La rueda en EffectCraft ya no muestra por un instante el contexto anterior al cambiar la selección.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.10.1/OrbitIt-0.10.1.zip\n\nWhat's new:\n- EffectCraft (BETA): new \"OrbitIt BETA\" panel inside EffectCraft (Window): shows whether OrbitIt is connected, turns the wheel on or off and reloads the menus.\n- EffectCraft can't open programs by itself: if OrbitIt isn't open when you start EffectCraft, it now tells you and explains how to open it.\n- OrbitIt appears in the Start menu (Windows search finds it) and leaves a desktop shortcut once.\n- Quitting OrbitIt from the tray warns you that EffectCraft won't be able to open it again.\n- The wheel in EffectCraft no longer shows the previous context for an instant when the selection changes."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.11.0/OrbitIt-0.11.0.zip\n\nNovedades:\n- Acciones fijas: los botones flotantes bajo la rueda están en cualquier menú (Ajustes de comp., Recortar entrada y salida) y Mayús+1 a 7 los ejecuta desde el teclado.\n- Tecla 0 con la rueda abierta: repite la última acción.\n- Aviso «Escribe para buscar» bajo la rueda.\n- Rueda sin nada seleccionado más limpia: Ajustes comp., Recortar a área, Ajustar a capas y Cola de render van en la carpeta «Composición».\n- Un perfil nuevo empieza con las ruedas de inicio, no vacío.\n- Capa › Más: Llevar al cabezal, Alargar al final, Congelar fotograma, Marcador, Recortar a sus keyframes, Mate con la capa de arriba, Mismo color y la carpeta «Organizar» (Mismo tipo, Capa guía, Separar grupos de forma).\n- Keyframes: Copiar y pegar easing, Keys al cabezal y Keys en cascada.\n- Propiedades: Wiggle con controles deslizantes y Expresión a keyframes.\n- Varias capas: Renombrar con números (Alt: buscar y reemplazar).\n- Comp: Ajustar la comp a sus capas.\n- Proyecto: Duplicar comp con sus precomps.\n- Bandeja: Buscar actualizaciones.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.11.0/OrbitIt-0.11.0.zip\n\nWhat's new:\n- Fixed actions: the floating buttons under the wheel are in every menu (Comp Settings, Trim In and Trim Out) and Shift+1 to 7 runs them from the keyboard.\n- Key 0 with the wheel open repeats the last action.\n- \"Type to search\" reminder under the wheel.\n- Cleaner wheel with nothing selected: Comp Settings, Trim to Work Area, Fit to Layers and Render Queue go into a \"Composition\" folder.\n- A new profile starts with the starter wheels instead of empty.\n- Layer › More: Move to Playhead, Extend to Comp End, Freeze Frame, Marker, Trim to Keyframes, Matte to Layer Above, Same Label and an \"Organize\" folder (Same Type, Guide Layer, Explode Shape Groups).\n- Keyframes: Copy and Paste Ease, Keys to Playhead and Cascade Keys.\n- Properties: Wiggle with sliders and Expression to Keyframes.\n- Several layers: Numbered Rename (Alt: find and replace).\n- Comp: Fit Comp to its Layers.\n- Project: Duplicate Comp with its Precomps.\n- Tray: Check for updates."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.10.1"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.11.0"
 }
