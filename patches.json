@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "patches": [
+    {
+      "entry": "{\"product\":\"com.orbitit\",\"version\":\"0.14.0\",\"seq\":1,\"id\":\"0.14.0-recarga\",\"at\":\"2026-12-06T19:52:47.623Z\",\"notes\":{\"es\":\"Al llegar un arreglo en caliente, el panel de OrbitIt se recarga solo para usarlo (antes hacía falta reiniciar After Effects).\",\"en\":\"When a hot fix arrives, the OrbitIt panel now reloads by itself to use it (before, After Effects had to be restarted).\"},\"files\":{\"js/updates.js\":{\"url\":\"https://raw.githubusercontent.com/zickfx/orbitit-updates/main/patches/0.14.0/1/js/updates.js\",\"bytes\":57536,\"sha256\":\"f493e0f64d7e2fb594d0c151622c901720fbca987ac7ed85ea244a99b7a3ac23\"}}}",
+      "sig": "jVGe/4+a1XjPKzZ7ihmwJRrJsVNzGe27icAymawvE/R21N9KnVLNTayAidrnbV6JwxItcNlXU/VWt7zlQeztBA=="
+    }
+  ]
+}
