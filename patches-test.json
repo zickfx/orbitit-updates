@@ -1,9 +1,0 @@
-{
-  "schema": 1,
-  "patches": [
-    {
-      "entry": "{\"product\":\"com.orbitit\",\"version\":\"0.14.0\",\"seq\":1,\"id\":\"ensayo\",\"at\":\"2026-12-06T19:19:55.786Z\",\"notes\":{\"es\":\"Ensayo de arreglo en caliente (el nombre OrbitIt se ve amarillo).\",\"en\":\"Hot fix rehearsal (the OrbitIt name looks yellow).\"},\"files\":{\"css/editor.css\":{\"url\":\"https://raw.githubusercontent.com/zickfx/orbitit-updates/main/patches/0.14.0/1/css/editor.css\",\"bytes\":38888,\"sha256\":\"e6c60cc1011a092781a2f4e9ac8d4832d88637b7c4e95193d94d45d21ba18f06\"}}}",
-      "sig": "IK9HI1dJeM1CBUHm4eTb+Ue6hf0wkM4GgGBByKBImA552FNLTqhqcQgZkDfUfXOY6BCvCFjCQV0xrJ3X4WrIDw=="
-    }
-  ]
-}
