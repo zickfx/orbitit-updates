@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip",
-    "bytes": 666712,
-    "sha256": "c10b2a04c199841f2e3b81fc43d62e476e740638fe72d8ae58aa0f9a2fd8a1fe"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.0/OrbitIt-0.14.0.zip",
+    "bytes": 692612,
+    "sha256": "b6918ccf172c09007598337b0a7d8ada254407f9b0389a75df21f86c054544fe"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip\n\nNovedades:\n- Aviso de versión nueva siempre activo: ocupa el panel y aparece una línea discreta bajo la rueda hasta que actualizas.\n- Copias de seguridad automáticas de tu configuración (las 5 últimas), con restaurar en Presets. Si la configuración se daña, se recupera sola.\n- Arreglos rápidos: los errores de esta versión se pueden corregir sin que tengas que actualizar.\n- Informes de error automáticos (solo si das permiso) para arreglar fallos antes.\n- Canal beta opcional en App › Actualizaciones.\n- Botón de donación con corazón. OrbitIt siempre será gratis.\n- Instala EDITKIT desde OrbitIt con un clic; sus acciones aparecen en tus ruedas.\n- Los presets exportados guardan su versión.\n- Nuevos usuarios: abrir carpetas al pasar el cursor y favoritos de inicio (Sólido, Capa de ajuste y Null).",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.13.0/OrbitIt-0.13.0.zip\n\nWhat's new:\n- Always-on new version notice: it covers the panel and shows a subtle line under the wheel until you update.\n- Automatic backups of your settings (last 5), with restore in Presets. A damaged config recovers by itself.\n- Quick fixes: bugs in this version can be fixed without you having to update.\n- Automatic error reports (only with your permission) to fix bugs sooner.\n- Optional beta channel in App › Updates.\n- Donate button with a heart. OrbitIt will always be free.\n- Install EDITKIT from OrbitIt in one click; its actions appear in your wheels.\n- Exported presets keep their version.\n- New users: folders open on hover and starter favorites (Solid, Adjustment Layer and Null)."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.0/OrbitIt-0.14.0.zip\n\nNovedades:\n- Tutorial de bienvenida: un recorrido de un minuto por lo básico, que detecta cuándo abres la rueda por primera vez. Vuelve a verlo en App › Ver tutorial.\n- Desinstalar OrbitIt desde App o desde Configuración de Windows › Aplicaciones, eligiendo si guardar tus ajustes.\n- Informes de error y recuento anónimo de uso para arreglar fallos antes y saber cómo va OrbitIt en cada After Effects. Nunca tu nombre ni tus proyectos; se apagan en App › Sugerencias.\n- Privacidad y licencia en App: OrbitIt es gratis y de código abierto (MIT).",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.0/OrbitIt-0.14.0.zip\n\nWhat's new:\n- Welcome tour: a one-minute walk through the basics that notices when you first open the wheel. See it again in App › Show tour.\n- Uninstall OrbitIt from App or from Windows Settings › Apps, choosing whether to keep your settings.\n- Error reports and an anonymous usage count to fix bugs sooner and know how OrbitIt does on each After Effects. Never your name or projects; turn them off in App › Suggestions.\n- Privacy and license in App: OrbitIt is free and open source (MIT)."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.13.0"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.0"
 }
