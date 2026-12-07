@@ -2,17 +2,17 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.2/OrbitIt-0.14.2.zip",
-    "bytes": 708249,
-    "sha256": "4b0d48ea24d481080973dcfc3930aeda3960a746c5a3a775043c9554c3a59bc1"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip",
+    "bytes": 708252,
+    "sha256": "5d603ab9919bc59edf058b9b9ffccdc4229b6f82bb291c77c6740236d5287eaf"
   },
   "releaseNotes": {
-    "es": "Actualizaciones firmadas (más seguras) y aviso al importar ajustes con botones que ejecutan scripts.",
-    "en": "Signed updates (safer) and a warning when importing settings with script buttons."
+    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip\n\nArreglo de contraste: la etiqueta del contexto activo (\"Ahora: …\") ya no se pierde cuando su píldora se vuelve blanca.",
+    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip\n\nContrast fix: the active context label (\"Now: …\") no longer disappears when its pill turns white."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.2",
-  "sig": "Ath+usVA/p6Q+5TwTuUAuOkMFyZ3sZSqmELCRPntx7jT2/JT3ZdSNPtAXlvOUn/nuoRzMh5/A904MIXjxjfACQ=="
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.3",
+  "sig": "RqrVBUxYADShkgfd53xdjnXjPW1zj+RiwvmI3B5b9aOZPIpm95gqyio+nQbJnM0L4guJsRn2aOtzGnHUC55MCg=="
 }
