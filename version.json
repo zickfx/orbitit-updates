@@ -2,16 +2,17 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.14.1",
+  "version": "0.14.2",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.1/OrbitIt-0.14.1.zip",
-    "bytes": 704240,
-    "sha256": "0330c2a769315b62c2f488ac5646dce762d9a80b9956eb8335df7911f2ebf316"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.2/OrbitIt-0.14.2.zip",
+    "bytes": 708249,
+    "sha256": "4b0d48ea24d481080973dcfc3930aeda3960a746c5a3a775043c9554c3a59bc1"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.1/OrbitIt-0.14.1.zip\n\nNovedades:\n- Más fiable: tus ajustes y presets ya no se pueden perder si otro programa (antivirus, copias, sincronización) tiene el archivo abierto un instante, y los cambios se guardan aunque la rueda esté leyendo.\n- Varios After Effects abiertos a la vez: la rueda usa el que tienes delante, con sus comandos y su idioma.\n- Funciona aunque otro programa u otro usuario del PC use el mismo puerto, y solo tu After Effects puede pedir acciones a la rueda.\n- Si After Effects se abre como administrador, OrbitIt se adapta o te avisa.\n- La rueda ya no se queda bloqueada tras un error, y se reactiva sola si Windows deja de pasarle el teclado.\n- Actualizaciones y arreglos más seguros, y los informes de error ocultan mejor los nombres de tus carpetas.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.1/OrbitIt-0.14.1.zip\n\nWhat's new:\n- More reliable: your settings and presets can no longer be lost when another program (antivirus, backup, sync) holds the file for a moment, and changes are saved even while the wheel is reading.\n- Several After Effects open at once: the wheel uses the one in front, with its commands and language.\n- Works even if another program or another user on the PC uses the same port, and only your After Effects can ask the wheel for actions.\n- If After Effects runs as administrator, OrbitIt adapts or tells you.\n- The wheel no longer gets stuck after an error, and comes back by itself if Windows stops passing it the keyboard.\n- Safer updates and hot fixes, and error reports hide your folder names better."
+    "es": "Actualizaciones firmadas (más seguras) y aviso al importar ajustes con botones que ejecutan scripts.",
+    "en": "Signed updates (safer) and a warning when importing settings with script buttons."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.1"
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.2",
+  "sig": "Ath+usVA/p6Q+5TwTuUAuOkMFyZ3sZSqmELCRPntx7jT2/JT3ZdSNPtAXlvOUn/nuoRzMh5/A904MIXjxjfACQ=="
 }
