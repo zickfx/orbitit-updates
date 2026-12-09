@@ -2,17 +2,17 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.14.3",
+  "version": "0.15.0",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip",
-    "bytes": 708252,
-    "sha256": "5d603ab9919bc59edf058b9b9ffccdc4229b6f82bb291c77c6740236d5287eaf"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.15.0/OrbitIt-0.15.0.zip",
+    "bytes": 725656,
+    "sha256": "004786fad30a09c1a5e14eeb7be1cb2e87a70f53d155f7f6500185375f39c3ae"
   },
   "releaseNotes": {
-    "es": "Descarga completa: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip\n\nArreglo de contraste: la etiqueta del contexto activo (\"Ahora: …\") ya no se pierde cuando su píldora se vuelve blanca.",
-    "en": "Full download: https://github.com/zickfx/orbitit-updates/releases/download/v0.14.3/OrbitIt-0.14.3.zip\n\nContrast fix: the active context label (\"Now: …\") no longer disappears when its pill turns white."
+    "es": "Mantén Alt o Shift con la rueda abierta y verás qué hace cada opción en su versión alternativa, con su icono y un brillo del color de acento. Nuevo Controlador de propiedades: un deslizador que mueve la misma propiedad en varias capas. Las ruedas con demasiadas opciones (Varias capas, Keyframes, Propiedad) ahora agrupan en carpetas. EDITKIT trae más acciones en subcarpetas. Arreglado: las subopciones que se quedaban a medias al abrirse.",
+    "en": "Hold Alt or Shift with the wheel open to see what each option does in its alternative version, with its icon and a glow in the accent colour. New Property Controller: one slider that drives the same property on several layers. Crowded wheels (Several layers, Keyframes, Property) now group into folders. EDITKIT brings more actions in subfolders. Fixed: sub-options that stopped halfway while opening."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.14.3",
-  "sig": "RqrVBUxYADShkgfd53xdjnXjPW1zj+RiwvmI3B5b9aOZPIpm95gqyio+nQbJnM0L4guJsRn2aOtzGnHUC55MCg=="
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.15.0",
+  "sig": "rUABNToZjt3JSnPKxqZGnbAR6looWM5UR49//E7rfYIklB7lcThsc66PfNVMWgp3cEFIXLTI1UJs5a5VpuAIDQ=="
 }
