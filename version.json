@@ -2,17 +2,17 @@
   "schema": 1,
   "product": "com.orbitit",
   "channel": "stable",
-  "version": "0.15.1",
+  "version": "0.15.2",
   "draft": false,
   "package": {
-    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.15.1/OrbitIt-0.15.1.zip",
-    "bytes": 725954,
-    "sha256": "b6cdd367f0f38c558dd93f3ae88e6dacd74cb89351ff3762e66a1ef639bb6f61"
+    "url": "https://github.com/zickfx/orbitit-updates/releases/download/v0.15.2/OrbitIt-0.15.2.zip",
+    "bytes": 726430,
+    "sha256": "65a2fdfa203a8f778f930b3beb1f9ab04afce4db4b6cbd1f0bcf40d47f5ebac3"
   },
   "releaseNotes": {
-    "es": "Descarga: https://github.com/zickfx/orbitit-updates/releases/download/v0.15.1/OrbitIt-0.15.1.zip · Quitado el brillo circular alrededor de la rueda y del cuadro de búsqueda. Al buscar, Alt muestra la versión alternativa de los resultados.",
-    "en": "Download: https://github.com/zickfx/orbitit-updates/releases/download/v0.15.1/OrbitIt-0.15.1.zip · Removed the circular glow around the wheel and the search box. While searching, Alt shows the alternative version of the results."
+    "es": "La carpeta Más de la rueda de Capa ahora agrupa Tiempo e Interruptores, para que no haya demasiados botones.",
+    "en": "The More folder on the Layer wheel now groups Timing and Switches, so it isn't crowded."
   },
-  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.15.1",
-  "sig": "MkKrhljHZBttJGmzqQgUws2YGj3GcgoVabUv5DJQJNMfUxuWCBHHdNl9pJMnz7JhJMRAuOWk/tbVpE+h9hnSDg=="
+  "releasePage": "https://github.com/zickfx/orbitit-updates/releases/tag/v0.15.2",
+  "sig": "lCqZd8xUw1zIyFUFKWQK9qlcFt9hAAo78VdOdWPMo53z3caG5nZTCCromRQtZFBld5OBROR21hFFUFsQGD7FBw=="
 }
