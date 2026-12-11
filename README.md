@@ -2,6 +2,8 @@
 
 Canal público de actualizaciones de **OrbitIt**, el menú radial para After Effects de ZickFX.
 
+**[Descargar OrbitIt para Windows](https://github.com/zickfx/orbitit-updates/releases/latest/download/OrbitIt-Setup.exe)** · [Download for Windows](https://github.com/zickfx/orbitit-updates/releases/latest/download/OrbitIt-Setup.exe)
+
 - `version.json`: última versión estable. OrbitIt la consulta como mucho una vez al día y solo instala cuando el usuario pulsa **Instalar**.
 - `messages.json`: noticias que se muestran en el editor de OrbitIt.
 - Los paquetes están en [Releases](../../releases). Cada uno se comprueba por tamaño y SHA-256 antes de instalarse.
