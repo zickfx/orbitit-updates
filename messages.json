@@ -1,5 +1,50 @@
 {
   "schema": 1,
   "product": "com.orbitit",
-  "messages": []
+  "messages": [
+    {
+      "id": "lanzamiento-publico",
+      "revision": 1,
+      "priority": "important",
+      "publishedAt": "2026-12-12T17:00:00Z",
+      "startsAt": "2026-12-12T17:00:00Z",
+      "expiresAt": "2027-01-12T17:00:00Z",
+      "title": {
+        "es": "OrbitIt ya es público",
+        "en": "OrbitIt is now public",
+        "pt-BR": "O OrbitIt agora é público",
+        "fr": "OrbitIt est désormais public",
+        "de": "OrbitIt ist jetzt öffentlich",
+        "it": "OrbitIt ora è pubblico",
+        "ja": "OrbitIt が公開されました",
+        "ko": "OrbitIt가 공개되었습니다",
+        "zh-CN": "OrbitIt 现已公开"
+      },
+      "body": {
+        "es": "Gracias por probarlo antes que nadie. Desde hoy cualquiera puede descargarlo gratis y revisar su código. Si te gusta, compártelo con quien edite en After Effects.",
+        "en": "Thanks for trying it before anyone else. From today anyone can download it for free and read its code. If you like it, share it with anyone who edits in After Effects.",
+        "pt-BR": "Obrigado por testá-lo antes de todos. A partir de hoje qualquer pessoa pode baixá-lo grátis e ver o código. Se gostar, compartilhe com quem edita no After Effects.",
+        "fr": "Merci de l’avoir essayé avant tout le monde. Dès aujourd’hui, tout le monde peut le télécharger gratuitement et lire son code. Si vous l’aimez, partagez-le avec ceux qui travaillent sur After Effects.",
+        "de": "Danke, dass du es als Erste:r ausprobiert hast. Ab heute kann es jede:r kostenlos herunterladen und den Code ansehen. Wenn es dir gefällt, teile es mit allen, die in After Effects arbeiten.",
+        "it": "Grazie per averlo provato prima di tutti. Da oggi chiunque può scaricarlo gratis e leggerne il codice. Se ti piace, condividilo con chi lavora in After Effects.",
+        "ja": "誰よりも早く試していただきありがとうございます。今日から誰でも無料でダウンロードでき、コードも公開されています。気に入ったら、After Effects を使う仲間に共有してください。",
+        "ko": "누구보다 먼저 사용해 주셔서 감사합니다. 오늘부터 누구나 무료로 다운로드하고 코드를 볼 수 있습니다. 마음에 드셨다면 After Effects를 쓰는 분들께 공유해 주세요.",
+        "zh-CN": "感谢你抢先试用。从今天起，任何人都可以免费下载并查看源代码。如果喜欢，请分享给使用 After Effects 的朋友。"
+      },
+      "action": {
+        "label": {
+          "es": "Ver en GitHub",
+          "en": "See on GitHub",
+          "pt-BR": "Ver no GitHub",
+          "fr": "Voir sur GitHub",
+          "de": "Auf GitHub ansehen",
+          "it": "Vedi su GitHub",
+          "ja": "GitHub で見る",
+          "ko": "GitHub에서 보기",
+          "zh-CN": "在 GitHub 上查看"
+        },
+        "url": "https://github.com/zickfx/OrbitIt"
+      }
+    }
+  ]
 }
