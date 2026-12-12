@@ -1,0 +1,2168 @@
+{
+  "version": 1,
+  "hotkey": {
+    "key": "Tab",
+    "ctrl": false,
+    "shift": false,
+    "alt": false,
+    "mouse": ""
+  },
+  "behavior": {
+    "tapMs": 250,
+    "folderDwellMs": 280,
+    "deadZone": 0.7,
+    "hoverOpen": true,
+    "releaseRuns": false,
+    "wheelPages": true,
+    "recentPage": true,
+    "digitsFavorites": true
+  },
+  "search": {
+    "enabled": true,
+    "layout": "list",
+    "flipMs": 260,
+    "commands": true,
+    "effects": true,
+    "presets": true,
+    "scripts": true,
+    "userPresets": true,
+    "aeScripts": true,
+    "folders": []
+  },
+  "appearance": {
+    "scale": 1.2,
+    "accent": "#F5C04A",
+    "labels": true,
+    "theme": "glass",
+    "themeSettings": {
+      "glass": { "blur": 10, "saturation": 118, "rim": 150, "corner": 16, "gap": 7.5, "shadow": 17, "brightness": 160, "tint": 34, "frost": 0, "sheen": 8 }
+    }
+  },
+  "bridge": {
+    "port": 47321
+  },
+  "activePreset": "Default",
+  "presets": {
+    "Default": {
+      "contexts": {
+        "project": [
+          {
+            "id": "p-newcomp",
+            "label": {
+              "en": "New Comp",
+              "es": "Nueva comp."
+            },
+            "icon": "film",
+            "color": "#F5C04A",
+            "type": "command",
+            "cmd": 2000,
+            "ref": "0005/NewComposition"
+          },
+          {
+            "id": "p-import",
+            "label": {
+              "en": "Import",
+              "es": "Importar"
+            },
+            "icon": "import",
+            "type": "command",
+            "cmd": 2003,
+            "ref": "0149/File"
+          },
+          {
+            "id": "p-save",
+            "label": {
+              "en": "Save",
+              "es": "Guardar"
+            },
+            "icon": "save",
+            "type": "action",
+            "action": "save"
+          },
+          {
+            "id": "p-incsave",
+            "label": {
+              "en": "Increment Save",
+              "es": "Guardar +1"
+            },
+            "icon": "copy-plus",
+            "type": "command",
+            "cmd": 3088,
+            "ref": "0002/IncrementandSave"
+          },
+          {
+            "id": "p-reduce",
+            "label": {
+              "en": "Reduce Project",
+              "es": "Reducir proyecto"
+            },
+            "icon": "shrink",
+            "type": "command",
+            "cmd": 2735,
+            "ref": "0002/ReduceProject"
+          },
+          {
+            "id": "p-purge",
+            "label": {
+              "en": "Purge Cache",
+              "es": "Depurar caché"
+            },
+            "icon": "eraser",
+            "color": "#FF6B6B",
+            "type": "command",
+            "cmd": 10200,
+            "ref": "0174/AllMemoryDiskCache"
+          }
+        ],
+        "comp": [
+          {
+            "id": "c-layers",
+            "label": {
+              "en": "New Layer",
+              "es": "Nueva capa"
+            },
+            "icon": "layers-2",
+            "color": "#8B7CFF",
+            "type": "folder",
+            "items": [
+              {
+                "id": "c-solid",
+                "label": {
+                  "en": "Solid",
+                  "es": "Sólido"
+                },
+                "icon": "square",
+                "type": "action",
+                "action": "newSolid"
+              },
+              {
+                "id": "c-null",
+                "label": {
+                  "en": "Null",
+                  "es": "Null"
+                },
+                "icon": "crosshair",
+                "type": "action",
+                "action": "newNull"
+              },
+              {
+                "id": "c-adjust",
+                "label": {
+                  "en": "Adjustment",
+                  "es": "Ajuste"
+                },
+                "icon": "contrast",
+                "type": "action",
+                "action": "newAdjustment"
+              },
+              {
+                "id": "c-shape",
+                "label": {
+                  "en": "Shape",
+                  "es": "Forma"
+                },
+                "icon": "shapes",
+                "type": "action",
+                "action": "newShape"
+              },
+              {
+                "id": "c-text",
+                "label": {
+                  "en": "Text",
+                  "es": "Texto"
+                },
+                "icon": "type",
+                "type": "action",
+                "action": "newText"
+              },
+              {
+                "id": "c-camera",
+                "label": {
+                  "en": "Camera",
+                  "es": "Cámara"
+                },
+                "icon": "video",
+                "type": "action",
+                "action": "newCamera"
+              },
+              {
+                "id": "c-light",
+                "label": {
+                  "en": "Light",
+                  "es": "Luz"
+                },
+                "icon": "lightbulb",
+                "type": "action",
+                "action": "newLight"
+              }
+            ]
+          },
+          {
+            "id": "c-fx",
+            "label": {
+              "en": "Effects",
+              "es": "Efectos"
+            },
+            "icon": "sparkles",
+            "color": "#FF7A59",
+            "type": "folder",
+            "items": [
+              {
+                "id": "fx-blur",
+                "label": {
+                  "en": "Gaussian Blur",
+                  "es": "Desenfoque"
+                },
+                "icon": "droplet",
+                "type": "effect",
+                "matchName": "ADBE Gaussian Blur 2"
+              },
+              {
+                "id": "fx-glow",
+                "label": {
+                  "en": "Glow",
+                  "es": "Resplandor"
+                },
+                "icon": "sun",
+                "type": "effect",
+                "matchName": "ADBE Glo2"
+              },
+              {
+                "id": "fx-fill",
+                "label": {
+                  "en": "Fill",
+                  "es": "Relleno"
+                },
+                "icon": "paint-bucket",
+                "type": "effect",
+                "matchName": "ADBE Fill"
+              },
+              {
+                "id": "fx-shadow",
+                "label": {
+                  "en": "Drop Shadow",
+                  "es": "Sombra"
+                },
+                "icon": "layers",
+                "type": "effect",
+                "matchName": "ADBE Drop Shadow"
+              },
+              {
+                "id": "fx-curves",
+                "label": {
+                  "en": "Curves",
+                  "es": "Curvas"
+                },
+                "icon": "chart-spline",
+                "type": "effect",
+                "matchName": "ADBE CurvesCustom"
+              },
+              {
+                "id": "fx-noise",
+                "label": {
+                  "en": "Fractal Noise",
+                  "es": "Ruido fractal"
+                },
+                "icon": "waves",
+                "type": "effect",
+                "matchName": "ADBE Fractal Noise"
+              },
+              {
+                "id": "fx-transform",
+                "label": {
+                  "en": "Transform",
+                  "es": "Transformar"
+                },
+                "icon": "move",
+                "type": "effect",
+                "matchName": "ADBE Geometry2"
+              },
+              {
+                "id": "fx-turb",
+                "label": {
+                  "en": "Turbulent Displace",
+                  "es": "Turbulencia"
+                },
+                "icon": "wind",
+                "type": "effect",
+                "matchName": "ADBE Turbulent Displace"
+              }
+            ]
+          },
+          {
+            "id": "c-tools",
+            "label": {
+              "en": "Tools",
+              "es": "Herramientas"
+            },
+            "icon": "mouse-pointer-2",
+            "color": "#5AB0FF",
+            "type": "folder",
+            "items": [
+              {
+                "id": "t-sel",
+                "label": {
+                  "en": "Selection",
+                  "es": "Selección"
+                },
+                "icon": "mouse-pointer-2",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Arrow"
+                }
+              },
+              {
+                "id": "t-hand",
+                "label": {
+                  "en": "Hand",
+                  "es": "Mano"
+                },
+                "icon": "hand",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Hand"
+                }
+              },
+              {
+                "id": "t-rot",
+                "label": {
+                  "en": "Rotate",
+                  "es": "Rotar"
+                },
+                "icon": "rotate-cw",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Rotate"
+                }
+              },
+              {
+                "id": "t-pen",
+                "label": {
+                  "en": "Pen",
+                  "es": "Pluma"
+                },
+                "icon": "pen-tool",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Pen"
+                }
+              },
+              {
+                "id": "t-rect",
+                "label": {
+                  "en": "Rectangle",
+                  "es": "Rectángulo"
+                },
+                "icon": "square",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Rect"
+                }
+              },
+              {
+                "id": "t-ell",
+                "label": {
+                  "en": "Ellipse",
+                  "es": "Elipse"
+                },
+                "icon": "circle",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_Oval"
+                }
+              },
+              {
+                "id": "t-text",
+                "label": {
+                  "en": "Type",
+                  "es": "Texto"
+                },
+                "icon": "type",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_TextH"
+                }
+              },
+              {
+                "id": "t-pan",
+                "label": {
+                  "en": "Pan Behind",
+                  "es": "Desplazar ancla"
+                },
+                "icon": "anchor",
+                "type": "action",
+                "action": "tool",
+                "args": {
+                  "tool": "Tool_PanBehind"
+                }
+              }
+            ]
+          },
+          {
+            "id": "c-precomp",
+            "label": {
+              "en": "Pre-compose",
+              "es": "Precomponer"
+            },
+            "icon": "box",
+            "type": "command",
+            "cmd": 2071,
+            "ref": "0006/Precompose"
+          },
+          {
+            "id": "c-comp",
+            "label": {
+              "en": "Composition",
+              "es": "Composición"
+            },
+            "icon": "sliders-horizontal",
+            "color": "#F5C04A",
+            "type": "folder",
+            "items": [
+              {
+                "id": "c-settings",
+                "label": {
+                  "en": "Comp Settings",
+                  "es": "Ajustes comp."
+                },
+                "icon": "settings-2",
+                "color": "#F5C04A",
+                "type": "command",
+                "cmd": 2007,
+                "ref": "0005/CompositionSettings"
+              },
+              {
+                "id": "c-trim",
+                "label": {
+                  "en": "Trim to Work Area",
+                  "es": "Recortar a área"
+                },
+                "icon": "crop",
+                "type": "command",
+                "cmd": 2360,
+                "ref": "0005/TrimComptoWorkArea"
+              },
+              {
+                "id": "c-fitlayers",
+                "label": {
+                  "en": "Fit to Layers",
+                  "es": "Ajustar a capas"
+                },
+                "icon": "shrink",
+                "type": "action",
+                "action": "compToLayers"
+              },
+              {
+                "id": "c-render",
+                "label": {
+                  "en": "Render Queue",
+                  "es": "Cola de render"
+                },
+                "icon": "clapperboard",
+                "type": "command",
+                "cmd": 2161,
+                "ref": "0005/AddtoRenderQueue"
+              }
+            ]
+          },
+          {
+            "id": "c-newcomp",
+            "label": {
+              "en": "New Comp",
+              "es": "Nueva comp."
+            },
+            "icon": "film",
+            "type": "command",
+            "cmd": 2000,
+            "ref": "0005/NewComposition"
+          },
+          {
+            "id": "c-marker",
+            "label": {
+              "en": "Marker",
+              "es": "Marcador"
+            },
+            "icon": "bookmark",
+            "type": "action",
+            "action": "addMarker"
+          }
+        ],
+        "layer": [
+          {
+            "id": "l-precomp",
+            "label": {
+              "en": "Pre-compose",
+              "es": "Precomponer"
+            },
+            "icon": "box",
+            "color": "#8B7CFF",
+            "type": "action",
+            "action": "precompose"
+          },
+          {
+            "id": "l-anchor",
+            "label": {
+              "en": "Center Anchor",
+              "es": "Centrar ancla"
+            },
+            "icon": "anchor",
+            "type": "command",
+            "cmd": 10312,
+            "ref": "0136/CenterAnchor"
+          },
+          {
+            "id": "l-fit",
+            "label": {
+              "en": "Fit to Comp",
+              "es": "Ajustar a comp."
+            },
+            "icon": "maximize",
+            "type": "command",
+            "cmd": 2156,
+            "ref": "0136/FittoComp"
+          },
+          {
+            "id": "l-fx",
+            "label": {
+              "en": "Effects",
+              "es": "Efectos"
+            },
+            "icon": "sparkles",
+            "color": "#FF7A59",
+            "type": "folder",
+            "items": [
+              {
+                "id": "lfx-blur",
+                "label": {
+                  "en": "Gaussian Blur",
+                  "es": "Desenfoque"
+                },
+                "icon": "droplet",
+                "type": "effect",
+                "matchName": "ADBE Gaussian Blur 2"
+              },
+              {
+                "id": "lfx-glow",
+                "label": {
+                  "en": "Glow",
+                  "es": "Resplandor"
+                },
+                "icon": "sun",
+                "type": "effect",
+                "matchName": "ADBE Glo2"
+              },
+              {
+                "id": "lfx-fill",
+                "label": {
+                  "en": "Fill",
+                  "es": "Relleno"
+                },
+                "icon": "paint-bucket",
+                "type": "effect",
+                "matchName": "ADBE Fill"
+              },
+              {
+                "id": "lfx-shadow",
+                "label": {
+                  "en": "Drop Shadow",
+                  "es": "Sombra"
+                },
+                "icon": "layers",
+                "type": "effect",
+                "matchName": "ADBE Drop Shadow"
+              },
+              {
+                "id": "lfx-curves",
+                "label": {
+                  "en": "Curves",
+                  "es": "Curvas"
+                },
+                "icon": "chart-spline",
+                "type": "effect",
+                "matchName": "ADBE CurvesCustom"
+              },
+              {
+                "id": "lfx-noise",
+                "label": {
+                  "en": "Fractal Noise",
+                  "es": "Ruido fractal"
+                },
+                "icon": "waves",
+                "type": "effect",
+                "matchName": "ADBE Fractal Noise"
+              },
+              {
+                "id": "lfx-transform",
+                "label": {
+                  "en": "Transform",
+                  "es": "Transformar"
+                },
+                "icon": "move",
+                "type": "effect",
+                "matchName": "ADBE Geometry2"
+              },
+              {
+                "id": "lfx-turb",
+                "label": {
+                  "en": "Turbulent Displace",
+                  "es": "Turbulencia"
+                },
+                "icon": "wind",
+                "type": "effect",
+                "matchName": "ADBE Turbulent Displace"
+              }
+            ]
+          },
+          {
+            "id": "l-dup",
+            "label": {
+              "en": "Duplicate",
+              "es": "Duplicar"
+            },
+            "icon": "copy",
+            "type": "action",
+            "action": "duplicate"
+          },
+          {
+            "id": "l-split",
+            "label": {
+              "en": "Split",
+              "es": "Dividir"
+            },
+            "icon": "scissors",
+            "type": "action",
+            "action": "split"
+          },
+          {
+            "id": "l-null",
+            "label": {
+              "en": "Parent to Null",
+              "es": "Null padre"
+            },
+            "icon": "link",
+            "type": "action",
+            "action": "parentToNull"
+          },
+          {
+            "id": "l-more",
+            "label": {
+              "en": "More",
+              "es": "Más"
+            },
+            "icon": "settings-2",
+            "color": "#5AB0FF",
+            "type": "folder",
+            "items": [
+              {
+                "id": "lm-time",
+                "label": {
+                  "en": "Timing",
+                  "es": "Tiempo"
+                },
+                "icon": "timer",
+                "type": "folder",
+                "color": "#3DD6A0",
+                "items": [
+                  {
+                    "id": "lm-seq",
+                    "label": {
+                      "en": "Sequence",
+                      "es": "Secuenciar"
+                    },
+                    "icon": "list-ordered",
+                    "type": "action",
+                    "action": "sequenceLayers"
+                  },
+                  {
+                    "id": "lm-trimin",
+                    "label": {
+                      "en": "Trim In",
+                      "es": "Recortar entrada"
+                    },
+                    "icon": "skip-back",
+                    "type": "action",
+                    "action": "trimIn"
+                  },
+                  {
+                    "id": "lm-trimout",
+                    "label": {
+                      "en": "Trim Out",
+                      "es": "Recortar salida"
+                    },
+                    "icon": "skip-forward",
+                    "type": "action",
+                    "action": "trimOut"
+                  },
+                  {
+                    "id": "lm-tohead",
+                    "label": {
+                      "en": "To Playhead",
+                      "es": "Al cabezal"
+                    },
+                    "icon": "arrow-right",
+                    "type": "action",
+                    "action": "moveToPlayhead"
+                  },
+                  {
+                    "id": "lm-extend",
+                    "label": {
+                      "en": "Extend to End",
+                      "es": "Alargar al final"
+                    },
+                    "icon": "expand",
+                    "type": "action",
+                    "action": "extendToComp"
+                  },
+                  {
+                    "id": "lm-freeze",
+                    "label": {
+                      "en": "Freeze Frame",
+                      "es": "Congelar"
+                    },
+                    "icon": "snowflake",
+                    "type": "action",
+                    "action": "freezeFrame"
+                  },
+                  {
+                    "id": "lm-trimkeys",
+                    "label": {
+                      "en": "Trim to Keys",
+                      "es": "Recortar a keys"
+                    },
+                    "icon": "diamond",
+                    "type": "action",
+                    "action": "trimToKeys"
+                  }
+                ]
+              },
+              {
+                "id": "lm-switch",
+                "label": {
+                  "en": "Switches",
+                  "es": "Interruptores"
+                },
+                "icon": "eye",
+                "type": "folder",
+                "color": "#5AB0FF",
+                "items": [
+                  {
+                    "id": "lm-3d",
+                    "label": {
+                      "en": "Toggle 3D",
+                      "es": "3D"
+                    },
+                    "icon": "box",
+                    "type": "action",
+                    "action": "toggle3D"
+                  },
+                  {
+                    "id": "lm-mb",
+                    "label": {
+                      "en": "Motion Blur",
+                      "es": "Desenfoque mov."
+                    },
+                    "icon": "wind",
+                    "type": "action",
+                    "action": "toggleMotionBlur"
+                  },
+                  {
+                    "id": "lm-solo",
+                    "label": {
+                      "en": "Solo",
+                      "es": "Solo"
+                    },
+                    "icon": "eye",
+                    "type": "action",
+                    "action": "toggleSolo"
+                  },
+                  {
+                    "id": "lm-lock",
+                    "label": {
+                      "en": "Lock",
+                      "es": "Bloquear"
+                    },
+                    "icon": "lock",
+                    "type": "action",
+                    "action": "toggleLock"
+                  }
+                ]
+              },
+              {
+                "id": "lm-reset",
+                "label": {
+                  "en": "Reset Transform",
+                  "es": "Reset transform."
+                },
+                "icon": "rotate-ccw",
+                "type": "action",
+                "action": "resetTransform"
+              },
+              {
+                "id": "lm-marker",
+                "label": {
+                  "en": "Marker",
+                  "es": "Marcador"
+                },
+                "icon": "bookmark",
+                "type": "action",
+                "action": "addMarker"
+              },
+              {
+                "id": "lm-matte",
+                "label": {
+                  "en": "Matte Above",
+                  "es": "Mate arriba"
+                },
+                "icon": "blend",
+                "type": "action",
+                "action": "matteToAbove"
+              },
+              {
+                "id": "lm-label",
+                "label": {
+                  "en": "Same Label",
+                  "es": "Mismo color"
+                },
+                "icon": "tag",
+                "type": "action",
+                "action": "selectSameLabel"
+              },
+              {
+                "id": "lm-org",
+                "label": {
+                  "en": "Organize",
+                  "es": "Organizar"
+                },
+                "icon": "folder",
+                "type": "folder",
+                "items": [
+                  {
+                    "id": "lm-type",
+                    "label": {
+                      "en": "Same Type",
+                      "es": "Mismo tipo"
+                    },
+                    "icon": "layers",
+                    "type": "action",
+                    "action": "selectSameType"
+                  },
+                  {
+                    "id": "lm-guide",
+                    "label": {
+                      "en": "Guide Layer",
+                      "es": "Capa guía"
+                    },
+                    "icon": "ghost",
+                    "type": "action",
+                    "action": "toggleGuide"
+                  },
+                  {
+                    "id": "lm-explode",
+                    "label": {
+                      "en": "Explode Groups",
+                      "es": "Separar grupos"
+                    },
+                    "icon": "shapes",
+                    "type": "action",
+                    "action": "explodeShapes"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "keys": [
+          {
+            "id": "k-easy",
+            "label": {
+              "en": "Easy Ease",
+              "es": "Easy Ease"
+            },
+            "icon": "spline",
+            "color": "#3DD6A0",
+            "type": "action",
+            "action": "ease",
+            "args": {
+              "in": 33.33,
+              "out": 33.33
+            }
+          },
+          {
+            "id": "k-interp",
+            "label": {
+              "en": "Interpolation",
+              "es": "Interpolación"
+            },
+            "icon": "spline",
+            "type": "folder",
+            "items": [
+              {
+                "id": "k-in",
+                "label": {
+                  "en": "Ease In",
+                  "es": "Ease In"
+                },
+                "icon": "trending-down",
+                "type": "action",
+                "action": "ease",
+                "args": {
+                  "in": 33.33
+                }
+              },
+              {
+                "id": "k-out",
+                "label": {
+                  "en": "Ease Out",
+                  "es": "Ease Out"
+                },
+                "icon": "trending-up",
+                "type": "action",
+                "action": "ease",
+                "args": {
+                  "out": 33.33
+                }
+              },
+              {
+                "id": "k-smooth",
+                "label": {
+                  "en": "Smooth 75",
+                  "es": "Suave 75"
+                },
+                "icon": "waves",
+                "type": "action",
+                "action": "ease",
+                "args": {
+                  "in": 75,
+                  "out": 75
+                }
+              },
+              {
+                "id": "k-strong",
+                "label": {
+                  "en": "Strong 90",
+                  "es": "Fuerte 90"
+                },
+                "icon": "activity",
+                "type": "action",
+                "action": "ease",
+                "args": {
+                  "in": 90,
+                  "out": 90
+                }
+              },
+              {
+                "id": "k-linear",
+                "label": {
+                  "en": "Linear",
+                  "es": "Lineal"
+                },
+                "icon": "minus",
+                "type": "action",
+                "action": "linear"
+              },
+              {
+                "id": "k-hold",
+                "label": {
+                  "en": "Hold",
+                  "es": "Mantener"
+                },
+                "icon": "pause",
+                "type": "action",
+                "action": "hold"
+              }
+            ]
+          },
+          {
+            "id": "k-rev",
+            "label": {
+              "en": "Reverse",
+              "es": "Invertir"
+            },
+            "icon": "flip-horizontal-2",
+            "type": "folder",
+            "items": [
+              {
+                "id": "k-reverse",
+                "label": {
+                  "en": "Reverse",
+                  "es": "Invertir"
+                },
+                "icon": "flip-horizontal-2",
+                "type": "action",
+                "action": "reverseKeys"
+              },
+              {
+                "id": "k-reverse-copy",
+                "label": {
+                  "en": "Copy Reversed",
+                  "es": "Duplicar invertido"
+                },
+                "icon": "copy-plus",
+                "type": "action",
+                "action": "reverseKeysCopy"
+              }
+            ]
+          },
+          {
+            "id": "k-ease",
+            "label": {
+              "en": "Copy Easing",
+              "es": "Copiar easing"
+            },
+            "icon": "clipboard",
+            "type": "folder",
+            "items": [
+              {
+                "id": "k-copyease",
+                "label": {
+                  "en": "Copy Easing",
+                  "es": "Copiar easing"
+                },
+                "icon": "clipboard",
+                "type": "action",
+                "action": "copyEase"
+              },
+              {
+                "id": "k-pasteease",
+                "label": {
+                  "en": "Paste Easing",
+                  "es": "Pegar easing"
+                },
+                "icon": "clipboard-paste",
+                "type": "action",
+                "action": "pasteEase"
+              }
+            ]
+          },
+          {
+            "id": "k-tohead",
+            "label": {
+              "en": "Keys to Playhead",
+              "es": "Keys al cabezal"
+            },
+            "icon": "arrow-right",
+            "type": "action",
+            "action": "keysToPlayhead"
+          }
+        ],
+        "layers.multi": [
+          {
+            "id": "m-align",
+            "label": {
+              "en": "Align & Distribute",
+              "es": "Alinear y distribuir"
+            },
+            "icon": "align-center-vertical",
+            "type": "folder",
+            "items": [
+              {
+                "id": "m-left",
+                "label": {
+                  "en": "Left",
+                  "es": "Izquierda"
+                },
+                "icon": "align-start-vertical",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "left"
+                }
+              },
+              {
+                "id": "m-hcenter",
+                "label": {
+                  "en": "Center H",
+                  "es": "Centro H"
+                },
+                "icon": "align-center-vertical",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "hcenter"
+                }
+              },
+              {
+                "id": "m-right",
+                "label": {
+                  "en": "Right",
+                  "es": "Derecha"
+                },
+                "icon": "align-end-vertical",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "right"
+                }
+              },
+              {
+                "id": "m-top",
+                "label": {
+                  "en": "Top",
+                  "es": "Arriba"
+                },
+                "icon": "align-start-horizontal",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "top"
+                }
+              },
+              {
+                "id": "m-vcenter",
+                "label": {
+                  "en": "Center V",
+                  "es": "Centro V"
+                },
+                "icon": "align-center-horizontal",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "vcenter"
+                }
+              },
+              {
+                "id": "m-bottom",
+                "label": {
+                  "en": "Bottom",
+                  "es": "Abajo"
+                },
+                "icon": "align-end-horizontal",
+                "type": "action",
+                "action": "alignLayers",
+                "args": {
+                  "to": "bottom"
+                }
+              },
+              {
+                "id": "m-disth",
+                "label": {
+                  "en": "Distribute H",
+                  "es": "Distribuir H"
+                },
+                "icon": "align-horizontal-distribute-center",
+                "type": "action",
+                "action": "distributeLayers",
+                "args": {
+                  "axis": "h"
+                },
+                "color": "#5AB0FF"
+              },
+              {
+                "id": "m-distv",
+                "label": {
+                  "en": "Distribute V",
+                  "es": "Distribuir V"
+                },
+                "icon": "align-vertical-distribute-center",
+                "type": "action",
+                "action": "distributeLayers",
+                "args": {
+                  "axis": "v"
+                },
+                "color": "#5AB0FF"
+              }
+            ],
+            "color": "#5AB0FF"
+          },
+          {
+            "id": "mm-time",
+            "label": {
+              "en": "Timing",
+              "es": "Tiempo"
+            },
+            "icon": "timer",
+            "type": "folder",
+            "color": "#3DD6A0",
+            "items": [
+              {
+                "id": "m-stagger",
+                "label": {
+                  "en": "Stagger",
+                  "es": "Escalonar"
+                },
+                "icon": "list-ordered",
+                "type": "action",
+                "action": "staggerLayers",
+                "args": {
+                  "frames": 2
+                }
+              },
+              {
+                "id": "mm-cascade",
+                "label": {
+                  "en": "Cascade Keys",
+                  "es": "Cascada keys"
+                },
+                "icon": "trending-up",
+                "type": "action",
+                "action": "cascadeKeys",
+                "args": {
+                  "frames": 2
+                }
+              },
+              {
+                "id": "m-seq",
+                "label": {
+                  "en": "Sequence",
+                  "es": "Secuenciar"
+                },
+                "icon": "rows-3",
+                "type": "action",
+                "action": "sequenceLayers"
+              },
+              {
+                "id": "mm-tohead",
+                "label": {
+                  "en": "To Playhead",
+                  "es": "Al cabezal"
+                },
+                "icon": "arrow-right",
+                "type": "action",
+                "action": "moveToPlayhead"
+              }
+            ]
+          },
+          {
+            "id": "mm-parent",
+            "label": {
+              "en": "Parent",
+              "es": "Emparentar"
+            },
+            "icon": "link",
+            "type": "folder",
+            "color": "#F5C04A",
+            "items": [
+              {
+                "id": "m-null",
+                "label": {
+                  "en": "Parent Null",
+                  "es": "Null padre"
+                },
+                "icon": "link",
+                "type": "action",
+                "action": "parentToNull"
+              },
+              {
+                "id": "m-parent",
+                "label": {
+                  "en": "Parent to Top",
+                  "es": "Emparentar arriba"
+                },
+                "icon": "link-2",
+                "type": "action",
+                "action": "parentToTop"
+              }
+            ]
+          },
+          {
+            "id": "mm-ctrl",
+            "label": {
+              "en": "Property Controller",
+              "es": "Controlador de propiedades"
+            },
+            "icon": "sliders-horizontal",
+            "type": "folder",
+            "color": "#B9ACFF",
+            "items": [
+              {
+                "id": "mm-ctrl-sel",
+                "label": {
+                  "en": "Selected",
+                  "es": "Seleccionada"
+                },
+                "icon": "mouse-pointer-2",
+                "type": "action",
+                "action": "propSlider",
+                "args": {
+                  "prop": "selected"
+                }
+              },
+              {
+                "id": "mm-ctrl-pos",
+                "label": {
+                  "en": "Position",
+                  "es": "Posición"
+                },
+                "icon": "move",
+                "type": "action",
+                "action": "propSlider",
+                "args": {
+                  "prop": "position"
+                }
+              },
+              {
+                "id": "mm-ctrl-scale",
+                "label": {
+                  "en": "Scale",
+                  "es": "Escala"
+                },
+                "icon": "scaling",
+                "type": "action",
+                "action": "propSlider",
+                "args": {
+                  "prop": "scale"
+                }
+              },
+              {
+                "id": "mm-ctrl-rot",
+                "label": {
+                  "en": "Rotation",
+                  "es": "Rotación"
+                },
+                "icon": "rotate-cw",
+                "type": "action",
+                "action": "propSlider",
+                "args": {
+                  "prop": "rotation"
+                }
+              },
+              {
+                "id": "mm-ctrl-opa",
+                "label": {
+                  "en": "Opacity",
+                  "es": "Opacidad"
+                },
+                "icon": "blend",
+                "type": "action",
+                "action": "propSlider",
+                "args": {
+                  "prop": "opacity"
+                }
+              }
+            ]
+          },
+          {
+            "id": "m-precomp",
+            "label": {
+              "en": "Pre-compose",
+              "es": "Precomponer"
+            },
+            "icon": "box",
+            "type": "action",
+            "action": "precompose",
+            "color": "#8B7CFF"
+          },
+          {
+            "id": "mm-rename",
+            "label": {
+              "en": "Rename",
+              "es": "Renombrar"
+            },
+            "icon": "text-cursor-input",
+            "type": "action",
+            "action": "batchRename"
+          }
+        ],
+        "prop": [
+          {
+            "id": "pr-key",
+            "label": {
+              "en": "Key at Playhead",
+              "es": "Keyframe aquí"
+            },
+            "icon": "diamond",
+            "type": "action",
+            "action": "addKeyframe",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "pr-expr",
+            "label": {
+              "en": "Expressions",
+              "es": "Expresiones"
+            },
+            "icon": "code",
+            "type": "folder",
+            "items": [
+              {
+                "id": "pr-wiggle",
+                "label": {
+                  "en": "Wiggle",
+                  "es": "Wiggle"
+                },
+                "icon": "activity",
+                "type": "action",
+                "action": "expression",
+                "args": {
+                  "code": "wiggle(2, 30)"
+                }
+              },
+              {
+                "id": "pr-wigglesl",
+                "label": {
+                  "en": "Wiggle + Sliders",
+                  "es": "Wiggle + controles"
+                },
+                "icon": "activity",
+                "type": "action",
+                "action": "wiggleSliders"
+              },
+              {
+                "id": "pr-loop",
+                "label": {
+                  "en": "Loop",
+                  "es": "Loop"
+                },
+                "icon": "repeat",
+                "type": "action",
+                "action": "expression",
+                "args": {
+                  "code": "loopOut(\"cycle\")"
+                }
+              },
+              {
+                "id": "pr-pingpong",
+                "label": {
+                  "en": "Ping-pong",
+                  "es": "Ping-pong"
+                },
+                "icon": "repeat-2",
+                "type": "action",
+                "action": "expression",
+                "args": {
+                  "code": "loopOut(\"pingpong\")"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pr-ctrl",
+            "label": {
+              "en": "Controller",
+              "es": "Controlador"
+            },
+            "icon": "sliders-horizontal",
+            "type": "action",
+            "action": "propSlider",
+            "args": {
+              "prop": "selected"
+            }
+          },
+          {
+            "id": "pr-noexpr",
+            "label": {
+              "en": "Remove Expression",
+              "es": "Quitar expresión"
+            },
+            "icon": "eraser",
+            "type": "action",
+            "action": "clearExpression",
+            "color": "#FF6B6B"
+          },
+          {
+            "id": "pr-bake",
+            "label": {
+              "en": "Bake",
+              "es": "A keyframes"
+            },
+            "icon": "flame",
+            "type": "action",
+            "action": "bakeExpression"
+          },
+          {
+            "id": "pr-reveal",
+            "label": {
+              "en": "Reveal Keyframes",
+              "es": "Ver keyframes"
+            },
+            "icon": "eye",
+            "type": "command",
+            "cmd": 2387,
+            "ref": "0013/RevealPropertiesWithKeyframes_2387"
+          }
+        ],
+        "prop.position": [
+          {
+            "id": "pp-key",
+            "label": {
+              "en": "Key at Playhead",
+              "es": "Keyframe aquí"
+            },
+            "icon": "diamond",
+            "type": "action",
+            "action": "addKeyframe",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "pp-sep",
+            "label": {
+              "en": "Separate Dimensions",
+              "es": "Separar dimensiones"
+            },
+            "icon": "split",
+            "type": "command",
+            "cmd": 3764,
+            "ref": "0013/SeparateDimensions_3764",
+            "color": "#5AB0FF"
+          },
+          {
+            "id": "pp-expr",
+            "label": {
+              "en": "Expressions",
+              "es": "Expresiones"
+            },
+            "icon": "code",
+            "type": "folder",
+            "items": [
+              {
+                "id": "pp-wiggle",
+                "label": {
+                  "en": "Wiggle",
+                  "es": "Wiggle"
+                },
+                "icon": "activity",
+                "type": "action",
+                "action": "expression",
+                "args": {
+                  "code": "wiggle(2, 40)"
+                }
+              },
+              {
+                "id": "pp-wigglesl",
+                "label": {
+                  "en": "Wiggle + Sliders",
+                  "es": "Wiggle + controles"
+                },
+                "icon": "activity",
+                "type": "action",
+                "action": "wiggleSliders"
+              },
+              {
+                "id": "pp-loop",
+                "label": {
+                  "en": "Loop",
+                  "es": "Loop"
+                },
+                "icon": "repeat",
+                "type": "action",
+                "action": "expression",
+                "args": {
+                  "code": "loopOut(\"cycle\")"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pp-ctrl",
+            "label": {
+              "en": "Controller",
+              "es": "Controlador"
+            },
+            "icon": "sliders-horizontal",
+            "type": "action",
+            "action": "propSlider",
+            "args": {
+              "prop": "selected"
+            }
+          },
+          {
+            "id": "pp-orient",
+            "label": {
+              "en": "Auto-Orient",
+              "es": "Auto-orientar"
+            },
+            "icon": "locate",
+            "type": "command",
+            "cmd": 2165,
+            "ref": "0136/AutoOrient_2165"
+          },
+          {
+            "id": "pp-noexpr",
+            "label": {
+              "en": "Remove Expression",
+              "es": "Quitar expresión"
+            },
+            "icon": "eraser",
+            "type": "action",
+            "action": "clearExpression",
+            "color": "#FF6B6B"
+          },
+          {
+            "id": "pp-bake",
+            "label": {
+              "en": "Bake",
+              "es": "A keyframes"
+            },
+            "icon": "flame",
+            "type": "action",
+            "action": "bakeExpression"
+          }
+        ],
+        "viewer.comp": [
+          {
+            "id": "v-text",
+            "label": {
+              "en": "Text",
+              "es": "Texto"
+            },
+            "icon": "type",
+            "type": "action",
+            "action": "newText",
+            "color": "#B9ACFF"
+          },
+          {
+            "id": "v-shape",
+            "label": {
+              "en": "Shape",
+              "es": "Forma"
+            },
+            "icon": "shapes",
+            "type": "action",
+            "action": "newShape"
+          },
+          {
+            "id": "v-null",
+            "label": {
+              "en": "Null",
+              "es": "Null"
+            },
+            "icon": "crosshair",
+            "type": "action",
+            "action": "newNull"
+          },
+          {
+            "id": "v-solid",
+            "label": {
+              "en": "Solid",
+              "es": "Sólido"
+            },
+            "icon": "square",
+            "type": "action",
+            "action": "newSolid"
+          },
+          {
+            "id": "v-pen",
+            "label": {
+              "en": "Pen",
+              "es": "Pluma"
+            },
+            "icon": "pen-tool",
+            "type": "action",
+            "action": "tool",
+            "args": {
+              "tool": "Tool_Pen"
+            }
+          },
+          {
+            "id": "v-rect",
+            "label": {
+              "en": "Rectangle",
+              "es": "Rectángulo"
+            },
+            "icon": "square-dashed",
+            "type": "action",
+            "action": "tool",
+            "args": {
+              "tool": "Tool_Rect"
+            }
+          },
+          {
+            "id": "v-cam",
+            "label": {
+              "en": "Camera",
+              "es": "Cámara"
+            },
+            "icon": "video",
+            "type": "action",
+            "action": "newCamera"
+          },
+          {
+            "id": "v-settings",
+            "label": {
+              "en": "Comp Settings",
+              "es": "Ajustes comp."
+            },
+            "icon": "settings",
+            "type": "command",
+            "cmd": 2007,
+            "ref": "0005/CompositionSettings"
+          }
+        ],
+        "viewer.layer": [
+          {
+            "id": "vl-align",
+            "type": "folder",
+            "view": "align",
+            "label": {
+              "en": "Align",
+              "es": "Alinear"
+            },
+            "icon": "align-c",
+            "color": "#5AB0FF",
+            "items": [
+              {
+                "id": "vl-al-h",
+                "type": "align",
+                "dir": "h",
+                "label": {
+                  "en": "Center H",
+                  "es": "Centrar H"
+                },
+                "icon": "align-center-vertical"
+              },
+              {
+                "id": "vl-al-v",
+                "type": "align",
+                "dir": "v",
+                "label": {
+                  "en": "Center V",
+                  "es": "Centrar V"
+                },
+                "icon": "align-center-horizontal"
+              },
+              {
+                "id": "vl-al-target",
+                "type": "align",
+                "dir": "target",
+                "label": {
+                  "en": "Comp ⇄ Selection",
+                  "es": "Comp ⇄ Selección"
+                },
+                "icon": "frame"
+              },
+              {
+                "id": "vl-al-repeat",
+                "type": "align",
+                "dir": "repeat",
+                "label": {
+                  "en": "Repeat last",
+                  "es": "Repetir última"
+                },
+                "icon": "repeat"
+              },
+              {
+                "id": "vl-al-margin",
+                "type": "align",
+                "dir": "margin",
+                "label": {
+                  "en": "Margin",
+                  "es": "Margen"
+                },
+                "icon": "square-dashed"
+              },
+              {
+                "id": "vl-al-anchor",
+                "type": "command",
+                "ref": "0136/CenterAnchor",
+                "cmd": 10312,
+                "label": {
+                  "en": "Center Anchor",
+                  "es": "Centrar ancla"
+                },
+                "icon": "anchor"
+              },
+              {
+                "id": "vl-al-fit",
+                "type": "command",
+                "ref": "0136/FittoComp",
+                "cmd": 2156,
+                "label": {
+                  "en": "Fit to Comp",
+                  "es": "Ajustar a comp."
+                },
+                "icon": "maximize"
+              }
+            ]
+          },
+          {
+            "id": "vl-anchor",
+            "label": {
+              "en": "Center Anchor",
+              "es": "Centrar ancla"
+            },
+            "icon": "anchor",
+            "type": "command",
+            "ref": "0136/CenterAnchor",
+            "cmd": 10312
+          },
+          {
+            "id": "vl-fit",
+            "label": {
+              "en": "Fit to Comp",
+              "es": "Ajustar a comp."
+            },
+            "icon": "maximize",
+            "type": "command",
+            "ref": "0136/FittoComp",
+            "cmd": 2156
+          },
+          {
+            "id": "vl-reset",
+            "label": {
+              "en": "Reset",
+              "es": "Restablecer"
+            },
+            "icon": "rotate-ccw",
+            "type": "action",
+            "action": "resetTransform"
+          },
+          {
+            "id": "vl-3d",
+            "label": {
+              "en": "3D",
+              "es": "3D"
+            },
+            "icon": "box",
+            "type": "action",
+            "action": "toggle3D"
+          },
+          {
+            "id": "vl-null",
+            "label": {
+              "en": "Parent Null",
+              "es": "Null padre"
+            },
+            "icon": "link",
+            "type": "action",
+            "action": "parentToNull",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "vl-dup",
+            "label": {
+              "en": "Duplicate",
+              "es": "Duplicar"
+            },
+            "icon": "copy",
+            "type": "action",
+            "action": "duplicate"
+          }
+        ],
+        "layer.camera": [
+          {
+            "id": "c-dof",
+            "label": {
+              "en": "Depth of Field",
+              "es": "Profundidad"
+            },
+            "icon": "aperture",
+            "type": "action",
+            "action": "toggleDepthOfField",
+            "color": "#B9ACFF"
+          },
+          {
+            "id": "c-rig",
+            "label": {
+              "en": "Control Null",
+              "es": "Null de control"
+            },
+            "icon": "link",
+            "type": "action",
+            "action": "parentToNull",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "c-orbit",
+            "label": {
+              "en": "Orbit Tool",
+              "es": "Orbitar"
+            },
+            "icon": "orbit",
+            "type": "action",
+            "action": "tool",
+            "args": {
+              "tool": "Tool_CameraMaya"
+            }
+          },
+          {
+            "id": "c-look",
+            "label": {
+              "en": "Look at All",
+              "es": "Mirar todo"
+            },
+            "icon": "focus",
+            "type": "command",
+            "cmd": 2835,
+            "ref": "0009/LookatAllLayers_2835"
+          },
+          {
+            "id": "c-dup",
+            "label": {
+              "en": "Duplicate",
+              "es": "Duplicar"
+            },
+            "icon": "copy",
+            "type": "action",
+            "action": "duplicate"
+          },
+          {
+            "id": "c-split",
+            "label": {
+              "en": "Split",
+              "es": "Dividir"
+            },
+            "icon": "scissors",
+            "type": "action",
+            "action": "split"
+          }
+        ],
+        "layer.text": [
+          {
+            "id": "t-anchor",
+            "label": {
+              "en": "Center Anchor",
+              "es": "Centrar ancla"
+            },
+            "icon": "anchor",
+            "type": "command",
+            "ref": "0136/CenterAnchor",
+            "cmd": 10312
+          },
+          {
+            "id": "t-shapes",
+            "label": {
+              "en": "Shapes from Text",
+              "es": "Formas desde texto"
+            },
+            "icon": "shapes",
+            "type": "command",
+            "find": {
+              "es": "Crear formas a partir de texto",
+              "en": "Create Shapes from Text"
+            },
+            "color": "#3DD6A0",
+            "cmd": 3781
+          },
+          {
+            "id": "t-null",
+            "label": {
+              "en": "Parent Null",
+              "es": "Null padre"
+            },
+            "icon": "link",
+            "type": "action",
+            "action": "parentToNull",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "t-dup",
+            "label": {
+              "en": "Duplicate",
+              "es": "Duplicar"
+            },
+            "icon": "copy",
+            "type": "action",
+            "action": "duplicate"
+          },
+          {
+            "id": "t-split",
+            "label": {
+              "en": "Split",
+              "es": "Dividir"
+            },
+            "icon": "scissors",
+            "type": "action",
+            "action": "split"
+          },
+          {
+            "id": "t-precomp",
+            "label": {
+              "en": "Pre-compose",
+              "es": "Precomponer"
+            },
+            "icon": "box",
+            "type": "action",
+            "action": "precompose",
+            "color": "#8B7CFF"
+          }
+        ],
+        "project.items": [
+          {
+            "id": "pi-comp",
+            "label": {
+              "en": "Comp from Selection",
+              "es": "Comp desde selección"
+            },
+            "icon": "film",
+            "type": "action",
+            "action": "compFromItems",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "pi-deepdup",
+            "label": {
+              "en": "Deep Duplicate",
+              "es": "Duplicar con precomps"
+            },
+            "icon": "boxes",
+            "type": "action",
+            "action": "deepDuplicate",
+            "color": "#F5C04A"
+          },
+          {
+            "id": "pi-folder",
+            "label": {
+              "en": "Group in Folder",
+              "es": "Agrupar en carpeta"
+            },
+            "icon": "folder-plus",
+            "type": "action",
+            "action": "groupInFolder"
+          },
+          {
+            "id": "pi-reveal",
+            "label": {
+              "en": "Reveal in Explorer",
+              "es": "Mostrar en el explorador"
+            },
+            "icon": "search",
+            "type": "action",
+            "action": "revealInExplorer"
+          },
+          {
+            "id": "pi-interp",
+            "label": {
+              "en": "Interpret",
+              "es": "Interpretar"
+            },
+            "icon": "sliders-horizontal",
+            "type": "command",
+            "cmd": 2102,
+            "ref": "0002/InterpretFootage_2102"
+          },
+          {
+            "id": "pi-replace",
+            "label": {
+              "en": "Replace",
+              "es": "Reemplazar"
+            },
+            "icon": "refresh-cw",
+            "type": "command",
+            "cmd": 2237,
+            "ref": "0002/ReplaceFootage_2237"
+          },
+          {
+            "id": "pi-import",
+            "label": {
+              "en": "Import",
+              "es": "Importar"
+            },
+            "icon": "import",
+            "type": "command",
+            "ref": "0149/File",
+            "cmd": 2003
+          }
+        ],
+        "favorites": [
+          {
+            "id": "fav-solid",
+            "label": {
+              "en": "Solid",
+              "es": "Sólido"
+            },
+            "icon": "square",
+            "type": "action",
+            "action": "newSolid"
+          },
+          {
+            "id": "fav-adjust",
+            "label": {
+              "en": "Adjustment layer",
+              "es": "Capa de ajuste"
+            },
+            "icon": "contrast",
+            "type": "action",
+            "action": "newAdjustment"
+          },
+          {
+            "id": "fav-null",
+            "label": {
+              "en": "Null",
+              "es": "Null"
+            },
+            "icon": "crosshair",
+            "type": "action",
+            "action": "newNull"
+          }
+        ]
+      },
+      "dock": [
+        {
+          "id": "d-compsettings",
+          "label": {
+            "en": "Comp Settings",
+            "es": "Ajustes comp."
+          },
+          "icon": "settings-2",
+          "color": "#F5C04A",
+          "type": "command",
+          "cmd": 2007,
+          "ref": "0005/CompositionSettings"
+        },
+        {
+          "id": "d-trimin",
+          "label": {
+            "en": "Trim In",
+            "es": "Recortar entrada"
+          },
+          "icon": "skip-back",
+          "color": "#5AB0FF",
+          "type": "action",
+          "action": "trimIn"
+        },
+        {
+          "id": "d-trimout",
+          "label": {
+            "en": "Trim Out",
+            "es": "Recortar salida"
+          },
+          "icon": "skip-forward",
+          "color": "#5AB0FF",
+          "type": "action",
+          "action": "trimOut"
+        },
+        {
+          "id": "d-undo",
+          "label": {
+            "en": "Undo",
+            "es": "Deshacer"
+          },
+          "icon": "undo-2",
+          "type": "command",
+          "cmd": 16,
+          "ref": "0003/Undo"
+        },
+        {
+          "id": "d-redo",
+          "label": {
+            "en": "Redo",
+            "es": "Rehacer"
+          },
+          "icon": "redo-2",
+          "type": "command",
+          "cmd": 2035,
+          "ref": "0003/Redo"
+        },
+        {
+          "id": "d-save",
+          "label": {
+            "en": "Save",
+            "es": "Guardar"
+          },
+          "icon": "save",
+          "type": "action",
+          "action": "save"
+        },
+        {
+          "id": "d-purge",
+          "label": {
+            "en": "Purge Cache",
+            "es": "Depurar caché"
+          },
+          "icon": "eraser",
+          "color": "#FF6B6B",
+          "type": "command",
+          "cmd": 10200,
+          "ref": "0174/AllMemoryDiskCache"
+        }
+      ]
+    }
+  }
+}
